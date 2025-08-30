@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Money Business</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1 id="branding-title">💰 Money Business</h1>
+    <div id="theme-selector">
+      <label for="primary-color">Select Theme Color:</label>
+      <input type="color" id="primary-color" value="#007bff" />
+    </div>
+  </header>
+
+  <main>
+    <div id="auth-container">
+
+      <div id="login-form" class="auth-form">
+        <h2>Login</h2>
+        <input type="text" id="login-username" placeholder="Username" autocomplete="username" />
+        <input type="password" id="login-password" placeholder="Password" autocomplete="current-password" />
+        <button id="login-btn">Login</button>
+        <p>Don't have an account? <a href="#" id="show-signup">Sign Up</a></p>
+        <p id="login-msg" class="message"></p>
+      </div>
+
+      <div id="signup-form" class="auth-form hidden">
+        <h2>Sign Up</h2>
+        <input type="text" id="signup-username" placeholder="Choose username" autocomplete="username" />
+        <input type="password" id="signup-password" placeholder="Choose password" autocomplete="new-password" />
+        <input type="password" id="signup-password-confirm" placeholder="Confirm password" autocomplete="new-password" />
+        <button id="signup-btn">Sign Up</button>
+        <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+        <p id="signup-msg" class="message"></p>
+      </div>
+
+    </div>
+
+    <div id="dashboard" class="hidden">
+      <h2>Welcome, <span id="user-name"></span>!</h2>
+      <button id="logout-btn">Logout</button>
+
+      <section class="stats">
+        <h3>Business Stats</h3>
+        <ul>
+          <li>Total Revenue: <strong>$<span id="stat-revenue">12,345</span></strong></li>
+          <li>Active Clients: <strong><span id="stat-clients">78</span></strong></li>
+          <li>Pending Orders: <strong><span id="stat-orders">15</span></strong></li>
+          <li>Growth Rate: <strong><span id="stat-growth">8.5%</span></strong></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
